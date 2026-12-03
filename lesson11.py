@@ -28,3 +28,63 @@ print(check_password(a))
 
 #task2
 
+import random
+print("TOPICS:")
+print("1. school")
+print("2. sports")
+print("3. animals")
+print("4. computer")
+
+school = ["history", "english", "math", "sport"]
+sports = ["football", "handball", "basketball", "tennis"]
+animals = ["dog", "lion", "sheep", "ant"]
+computer = ["camera", "cpu", "screen", "keyboard"]
+choice = input("choose a topic of the list:")
+if choice == "school":
+     word = random.choice(school)
+     list = []
+     for c in word:
+         list.append('_')
+
+     while True:
+         letter1 = input("letter:").lower()[0]
+         for i in range(len(word)):
+             if letter1 == word[i]:
+                 list[i] = letter1
+                 print(" ".join(list))
+elif choice == "sports":
+    word = random.choice(sports)
+    list = []
+    for c in word:
+        list.append('_')
+
+    while True:
+        letter1 = input("letter:").lower()[0]
+        for i in range(len(word)):
+            if letter1 == word[i]:
+                list[i] = letter1
+                print(" ".join(list))
+elif choice == "animals":
+    word = random.choice(animals)
+    list = []
+    for c in word:
+        list.append('_')
+
+    while True:
+        letter1 = input("letter:").lower()[0]
+        for i in range(len(word)):
+            if letter1 == word[i]:
+                list[i] = letter1
+                print(" ".join(list))
+elif choice == "computer":
+    word = random.choice(computer)
+    list = []
+    for c in word:
+        list.append('_')
+
+    while True:
+        letter1 = input("letter:").lower()[0]
+        for i in range(len(word)):
+            if letter1 == word[i]:
+                list[i] = letter1
+                print(" ".join(list))
