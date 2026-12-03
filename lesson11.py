@@ -1,3 +1,5 @@
+#task1
+
 print("the password should include letters and numbers")
 print("thr password should include at least 8 symbols")
 
@@ -23,3 +25,6 @@ def check_password(password:input):
 a = input("password: ")
 
 print(check_password(a))
+
+#task2
+
