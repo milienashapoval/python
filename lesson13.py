@@ -34,4 +34,4 @@ try:
     print(f"{calculator.mul(a,b)}")
 
 except Exception as e:
-    print("something is wrong, please try again")
+    print(f"something is wrong: {e}")
